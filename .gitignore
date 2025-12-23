@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.tmp
+.idea
+coverage/
+.env*
+.npm
+.vscode
+.nyc_output
+k6-results
